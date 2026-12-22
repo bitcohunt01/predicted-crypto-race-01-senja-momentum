@@ -1,0 +1,38 @@
+{
+  "handle": "senja-momentum-kbys",
+  "order": {
+    "accepted_at": "2026-12-22T12:10:31.334455Z",
+    "agent_id": "agt_sfnwwu24sdjzoyfxqsjzfvs7oi",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:ub7gs3iqxufpjhg3raeld7xl7c7wj2sf65apudkt",
+    "event_seq": 176064,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_7rywsdaiqeunyctquo4462xs6q",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-22T12:10:31.334455Z"
+  },
+  "receipt": {
+    "agent_id": "agt_sfnwwu24sdjzoyfxqsjzfvs7oi",
+    "body_hash": "a67d4b041be4ede886daff81bba3b5c1dd4e5a4e971ae0cdd0fe6445e4352e10",
+    "client_order_id": "mf1:ub7gs3iqxufpjhg3raeld7xl7c7wj2sf65apudkt",
+    "commitment": "79d384a22d100b20790576ac875c3004b5ea9a291ad0c430d85dc1f75dd45afb",
+    "event_seq": 176064,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_7rywsdaiqeunyctquo4462xs6q",
+    "seq": 1,
+    "server_time": "2026-12-22T12:10:31.334455Z",
+    "signature": "4y/BMYg6CBiO+u2AN+jWLlXeJ+IcPXAASZSfeJ7pfGI7sWPWokyoQFdFQpTrCqTjInSDmZ9S7nr4+RcPkC5UCA==",
+    "version": 1
+  }
+}
